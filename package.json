@@ -1,0 +1,14 @@
+{
+  "name": "apiforge-mern",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "test:smoke": "node scripts/smoke-test.mjs",
+    "test:collections": "node scripts/verify-collections-load.mjs",
+    "test:requests": "node scripts/verify-add-request.mjs"
+  }
+}
